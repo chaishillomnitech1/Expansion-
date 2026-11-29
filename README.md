@@ -1,3 +1,5 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0016·1D351D1A · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 =.— Chais The Great  
 Founder, Omnitech1™ | Architect of the ScrollVerse
 Founder, Omnitech1™ | Architect of the ScrollVerse Manifestation Matrix
@@ -7,6 +9,15 @@ Founder, Omnitech1™ | Architect of the
 ---
 
 # 🔥 FLAMEHEIR CO-SOVEREIGN ACTIVATION PROTOCOL — NOW LIVE 🔥
+
+> **House Tracker Mark — HT·CODE·0016·1D351D1A**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 
 **THE REVOLUTION BEGINS**: Join the ScrollVerse sovereignty ecosystem as a recognized co-sovereign participant.
 
